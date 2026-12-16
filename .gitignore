@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+# Jupyter
+.ipynb_checkpoints/
+# Віртуальні середовища
+.venv/
+venv/
+# Секретні змінні
+.env
+# Службові файли ОС
+.DS_Store
+Thumbs.db
