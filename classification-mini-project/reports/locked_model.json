@@ -1,0 +1,29 @@
+{
+  "model": "Logistic Regression",
+  "params": {
+    "C": 10.0,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": null,
+    "max_iter": 2000,
+    "multi_class": "deprecated",
+    "n_jobs": null,
+    "penalty": "l2",
+    "random_state": 42,
+    "solver": "liblinear",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "preprocessing": {
+    "numeric": "median + StandardScaler",
+    "categorical": "most_frequent + OneHotEncoder(handle_unknown=ignore)"
+  },
+  "criterion": "CV F1, ROC AUC, менший std, recall",
+  "CV_F1": 0.8362956154058278,
+  "CV_ROC_AUC": 0.9001520218911523,
+  "CV_F1_std": 0.012718345050214006,
+  "CV_Recall": 0.8015810276679842
+}
